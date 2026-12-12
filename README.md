@@ -34,7 +34,7 @@
 
 [![永劫无间个人主页](https://raw.githubusercontent.com/xie952/yongjie-homepage/master/public/hero-poster.webp)](https://github.com/xie952/yongjie-homepage)
 
-`React 18` · `Vite 6` · `GSAP ScrollTrigger` · `Lenis` · `motion` · `Vitest 断言验收`
+`React 18` · `Vite 6` · `GSAP ScrollTrigger` · `Lenis` · `motion` · `数据校验脚本`
 
 **看点**：全站数据收敛在**一个** `stats.js` 里，换数据不用碰组件；水墨加载屏内联在 `index.html`（搬进 React 会自己闪白）；卡片 3D 翻面、磁性按钮、AnimatedList / MagicBento 全部内联实现，零新增运行时依赖。
 
